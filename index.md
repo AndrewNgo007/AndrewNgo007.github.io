@@ -4,7 +4,7 @@ Hello everybody this is my homepage! My name is Andrew Ngo and I am a student at
 
 ## Computer Science Projects
 
-My Github page is https://github.com/AndrewNgo007/AndrewNgo007.github.io.git
+My Github page is [https://github.com/AndrewNgo007/AndrewNgo007.github.io.git](https://)
 
 ### CPSC 120
 
